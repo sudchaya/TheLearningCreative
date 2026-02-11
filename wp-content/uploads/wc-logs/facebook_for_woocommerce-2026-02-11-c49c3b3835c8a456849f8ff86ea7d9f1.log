@@ -1,0 +1,204 @@
+2026-02-11T01:10:15+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T01:10:15+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T01:10:15+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:10:15+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:14:55+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:20:53+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:25:27+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:30:35+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:34:51+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:40:51+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:45:26+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:51:02+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T01:55:48+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:00:24+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:06:12+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:10:22+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:15:25+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T02:15:25+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T02:15:25+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:20:09+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:26:02+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:30:37+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:35:22+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:39:46+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job ba33e4bcbc8815f8d4fa0569c9027e00: Cannot create the API instance because the access token is missing.
+2026-02-11T02:40:37+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:40:52+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job cf051f9821867eb2e0102b64edbbe351: Cannot create the API instance because the access token is missing.
+2026-02-11T02:41:03+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job f20d2d49116a64dc11166621ae8f6493: Cannot create the API instance because the access token is missing.
+2026-02-11T02:41:30+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job c2c710aea73c82149f9223ba57035f06: Cannot create the API instance because the access token is missing.
+2026-02-11T02:41:37+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 8a4ba257eecc33861a4e61f4328b8cc3: Cannot create the API instance because the access token is missing.
+2026-02-11T02:45:54+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:49:53+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T02:51:17+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-02-11T02:51:17+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id(Object(WP_Term))
+#2 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback(18, 18, Array)
+#3 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#5 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/taxonomy.php(2697): do_action('create_product_...', 18, 18, Array)
+#6 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/includes/ajax-actions.php(623): wp_insert_term('Phonics', 'product_cat', Array)
+#7 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): _wp_ajax_add_hierarchical_term('')
+#8 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#9 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#10 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/admin-ajax.php(192): do_action('wp_ajax_add-pro...')
+#11 {main}
+2026-02-11T02:55:00+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:00:16+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:05:23+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:06:06+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 76c7181046499384d9c51cb7b7ab8045: Cannot create the API instance because the access token is missing.
+2026-02-11T03:07:36+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-02-11T03:07:36+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id(Object(WP_Term))
+#2 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback(19, 19, Array)
+#3 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#5 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/taxonomy.php(2697): do_action('create_product_...', 19, 19, Array)
+#6 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/includes/ajax-actions.php(623): wp_insert_term('11+ entrance ex...', 'product_cat', Array)
+#7 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): _wp_ajax_add_hierarchical_term('')
+#8 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#9 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#10 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/admin-ajax.php(192): do_action('wp_ajax_add-pro...')
+#11 {main}
+2026-02-11T03:10:15+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-02-11T03:10:15+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id(Object(WP_Term))
+#2 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback(20, 20, Array)
+#3 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#5 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/taxonomy.php(2697): do_action('create_product_...', 20, 20, Array)
+#6 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/includes/ajax-actions.php(623): wp_insert_term('Maths', 'product_cat', Array)
+#7 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): _wp_ajax_add_hierarchical_term('')
+#8 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#9 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#10 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/admin-ajax.php(192): do_action('wp_ajax_add-pro...')
+#11 {main}
+2026-02-11T03:10:57+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:15:29+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T03:15:29+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T03:15:29+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:17:05+00:00 NOTICE There was an error trying to get product set data in a catalog: Cannot create the API instance because the access token is missing.
+2026-02-11T03:17:05+00:00 ERROR ProductSetSync exception: exception_code : 0; exception_class : WooCommerce\Facebook\Framework\Api\Exception: exception_message : Cannot create the API instance because the access token is missing.; exception_trace : #0 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(139): WC_Facebookcommerce->get_api()
+#1 /Users/apple/Local Sites/thelearningcreative/app/public/wp-content/plugins/facebook-for-woocommerce/includes/ProductSets/ProductSetSync.php(65): WooCommerce\Facebook\ProductSets\ProductSetSync->get_fb_product_set_id(Object(WP_Term))
+#2 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): WooCommerce\Facebook\ProductSets\ProductSetSync->on_create_or_update_product_wc_category_callback(21, 21, Array)
+#3 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters(NULL, Array)
+#4 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#5 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/taxonomy.php(2697): do_action('create_product_...', 21, 21, Array)
+#6 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/includes/ajax-actions.php(623): wp_insert_term('English', 'product_cat', Array)
+#7 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(341): _wp_ajax_add_hierarchical_term('')
+#8 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/class-wp-hook.php(365): WP_Hook->apply_filters('', Array)
+#9 /Users/apple/Local Sites/thelearningcreative/app/public/wp-includes/plugin.php(522): WP_Hook->do_action(Array)
+#10 /Users/apple/Local Sites/thelearningcreative/app/public/wp-admin/admin-ajax.php(192): do_action('wp_ajax_add-pro...')
+#11 {main}
+2026-02-11T03:20:23+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:23:07+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 49b10927121a94427a66155b4edd999c: Cannot create the API instance because the access token is missing.
+2026-02-11T03:25:08+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:28:39+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job fefae3dd0877f54b6802dc41e05721e5: Cannot create the API instance because the access token is missing.
+2026-02-11T03:28:47+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job efa5c9a74f32559518ffe330da4158d8: Cannot create the API instance because the access token is missing.
+2026-02-11T03:28:50+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 813549aaf884e3f7cacae4b721a92805: Cannot create the API instance because the access token is missing.
+2026-02-11T03:28:54+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 6b4c690e2d7ab7e8795a208182d1e823: Cannot create the API instance because the access token is missing.
+2026-02-11T03:28:58+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 2aca92ce640493eae74ca25dd5889ca9: Cannot create the API instance because the access token is missing.
+2026-02-11T03:29:02+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job b0a57763a5572dde214b3efdeb1d2c5b: Cannot create the API instance because the access token is missing.
+2026-02-11T03:29:06+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 842e847c2d9a555c3fe1f5870b559629: Cannot create the API instance because the access token is missing.
+2026-02-11T03:29:11+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job a3437d53ce5b129e8afd5b175e6400af: Cannot create the API instance because the access token is missing.
+2026-02-11T03:29:17+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job b68955c82a4728bd5437efa5418f3941: Cannot create the API instance because the access token is missing.
+2026-02-11T03:29:23+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 247ac5cd5696c9c5692d39142a5538d9: Cannot create the API instance because the access token is missing.
+2026-02-11T03:29:28+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job ca10ed0f86605c9c517abf12fade431a: Cannot create the API instance because the access token is missing.
+2026-02-11T03:29:35+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 42c7f87cdf8f384183c9907bb4a51970: Cannot create the API instance because the access token is missing.
+2026-02-11T03:30:08+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job dcc67876bb7c550df8dffe5ad93c22b1: Cannot create the API instance because the access token is missing.
+2026-02-11T03:30:28+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job c0146f929713a007de76b2f5f25de3c1: Cannot create the API instance because the access token is missing.
+2026-02-11T03:30:30+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:31:41+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job e9b16713425618881f6e6d5aeefda8fc: Cannot create the API instance because the access token is missing.
+2026-02-11T03:34:52+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 05a543877d8d612a94998f126ab15f59: Cannot create the API instance because the access token is missing.
+2026-02-11T03:35:01+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 1a36c60d0bcdfadbe71366474efc0012: Cannot create the API instance because the access token is missing.
+2026-02-11T03:35:05+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 7ce38b5d387feba2569f2fd2089ab023: Cannot create the API instance because the access token is missing.
+2026-02-11T03:35:06+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:35:12+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job c181353042a45989c21e548909078291: Cannot create the API instance because the access token is missing.
+2026-02-11T03:35:18+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job ed9d73038937ab5d11430824d31735db: Cannot create the API instance because the access token is missing.
+2026-02-11T03:40:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:40:28+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 985fdf169149293282fffe68093d4480: Cannot create the API instance because the access token is missing.
+2026-02-11T03:40:44+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 92373b063129955704569b63a38c5c6f: Cannot create the API instance because the access token is missing.
+2026-02-11T03:40:51+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 442061dd37042dce98dadcf048dd67ed: Cannot create the API instance because the access token is missing.
+2026-02-11T03:40:55+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 3a5fa4c47d887521b5b826d598bbe96b: Cannot create the API instance because the access token is missing.
+2026-02-11T03:40:59+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 34fc38046be9fca1c1fc5f64f94cb866: Cannot create the API instance because the access token is missing.
+2026-02-11T03:41:02+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 7cf0a26fb266b1cbd20cb773258d3d87: Cannot create the API instance because the access token is missing.
+2026-02-11T03:41:07+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job cbfe8ceae11519cbd95248ebd4339e5d: Cannot create the API instance because the access token is missing.
+2026-02-11T03:41:11+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job a2b1f7ad5b69f5c52e4ce422672c7a08: Cannot create the API instance because the access token is missing.
+2026-02-11T03:41:15+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 29c6eca16e6cbf020e740392b2bb5d77: Cannot create the API instance because the access token is missing.
+2026-02-11T03:41:19+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 45f0df6bcecb5eb447e2fe345a5fde5f: Cannot create the API instance because the access token is missing.
+2026-02-11T03:42:52+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job d1fbe5365bf60c52c4212762816b872c: Cannot create the API instance because the access token is missing.
+2026-02-11T03:43:23+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 7136506031a4329f3821085b1a339e96: Cannot create the API instance because the access token is missing.
+2026-02-11T03:44:33+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job a06a4ef9cf88240993930dd7f12b05d1: Cannot create the API instance because the access token is missing.
+2026-02-11T03:44:37+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 613773e1e645d971d94fc3e99a8d9a15: Cannot create the API instance because the access token is missing.
+2026-02-11T03:44:40+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job df724f868bd4f6732d57987075106e49: Cannot create the API instance because the access token is missing.
+2026-02-11T03:44:45+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job aaef23b577a495c889b3865f19382c88: Cannot create the API instance because the access token is missing.
+2026-02-11T03:44:49+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 0a530fac1cd6bc449e785b418081fe6a: Cannot create the API instance because the access token is missing.
+2026-02-11T03:44:49+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:44:54+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 70bf677baf61ab7f53b4740f05315b27: Cannot create the API instance because the access token is missing.
+2026-02-11T03:44:59+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 1f19d1b1880b97a9931e8e9c8cc9ff5f: Cannot create the API instance because the access token is missing.
+2026-02-11T03:45:04+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 248d6f270ff3b8ee4250c56e8b8b803c: Cannot create the API instance because the access token is missing.
+2026-02-11T03:45:09+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 3079e8b15c7ff4a54967c99d353a5a07: Cannot create the API instance because the access token is missing.
+2026-02-11T03:45:14+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job ed29aa31da728f6938ca6d4aaec09bd0: Cannot create the API instance because the access token is missing.
+2026-02-11T03:48:26+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job d6edf7511b59a8408679bfd0174b38d0: Cannot create the API instance because the access token is missing.
+2026-02-11T03:48:30+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job b25e494b06b2f737609a9977c97b1be9: Cannot create the API instance because the access token is missing.
+2026-02-11T03:48:35+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job ed802d14250851fa0300f92ba4748931: Cannot create the API instance because the access token is missing.
+2026-02-11T03:48:38+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job b7219d5bb6c767880532cf933041ebc0: Cannot create the API instance because the access token is missing.
+2026-02-11T03:48:41+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 93f54955ba5aa6ea7daef8b1ab1a90bb: Cannot create the API instance because the access token is missing.
+2026-02-11T03:48:45+00:00 NOTICE There was an error trying sync products using the Catalog Batch API for job 6f38f73986d4895ca02dd1b8264f0714: Cannot create the API instance because the access token is missing.
+2026-02-11T03:49:47+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T03:55:15+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:00:24+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:05:23+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:10:23+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:16:33+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T04:16:33+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T04:16:33+00:00 ERROR Error persisting error logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:16:33+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:22:55+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:25:45+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:30:45+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:35:48+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:40:35+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:45:31+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:50:44+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T04:56:06+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:00:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:07:04+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:11:22+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:16:03+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:20:10+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:25:39+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:32:10+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:38:13+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T05:42:22+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:02:52+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:02:58+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:05:29+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:10:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:15:13+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T06:15:13+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T06:15:13+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:20:13+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:25:40+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:31:19+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:35:29+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:40:32+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:45:26+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:50:02+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T06:55:20+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:00:37+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:06:05+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:10:46+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:15:20+00:00 WARNING Product feed scheduling failed: Integration not configured. : {"flow_name":"product_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T07:15:20+00:00 WARNING Language override feed scheduling failed: Integration not configured. : {"flow_name":"language_override_feed","flow_step":"schedule_feed_generation"}
+2026-02-11T07:15:20+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:20:35+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:25:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:31:02+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:35:55+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:40:49+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:45:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:50:13+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T07:55:15+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T08:00:19+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T08:05:20+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []
+2026-02-11T08:10:21+00:00 ERROR Error persisting Meta logs: Cannot create the API instance because the access token is missing. : []

@@ -1,0 +1,159 @@
+2026-02-11T01:13:48+00:00 DEBUG #2954 - [New Request] GET /wp-admin/admin.php
+2026-02-11T01:13:48+00:00 DEBUG #2954 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:13:48+00:00 WARNING #2954 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-02-11T01:15:41+00:00 DEBUG #7056 - [New Request] GET /wp-json/wc/v3/wc_paypal/webhooks
+2026-02-11T01:15:41+00:00 DEBUG #7056 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:20:03+00:00 DEBUG #1479 - [New Request] POST /wp-admin/admin-ajax.php
+2026-02-11T01:20:03+00:00 INFO #1479 - No customers for payment tokens migration.
+2026-02-11T01:25:26+00:00 DEBUG #7296 - [New Request] GET /wp-admin/admin.php
+2026-02-11T01:25:26+00:00 DEBUG #7296 - GET https://api.woocommerce.com/integrations/ppc/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:25:26+00:00 WARNING #7296 - [Error] Not Found CONTEXT: {"args":{"method":"GET","headers":{"Authorization":"Bearer token","Content-Type":"application/json"}},"response":{"headers":{},"body":"{"statusCode":404,"error":"Not Found","message":"Not Found"}","response":{"code":404,"message":"Not Found"},"cookies":[],"filename":null,"http_response":{"data":null,"headers":null,"status":null}}}
+2026-02-11T01:30:47+00:00 DEBUG #2741 - [New Request] GET /wp-json/wc/v3/wc_paypal/webhooks
+2026-02-11T01:30:47+00:00 DEBUG #2741 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:32:35+00:00 DEBUG #6801 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:32:35+00:00 INFO #6801 - Generating onboarding URL for: production-express_checkout-
+2026-02-11T01:32:37+00:00 DEBUG #6801 - POST https://api.woocommerce.com/integrations/ppc/v2/customer/partner-referrals
+Request Body: {"partner_config_override":{"return_url":"http:\/\/thelearningcreative.local\/wp-admin\/admin.php?page=wc-settings&tab=checkout&section=ppcp-gateway&ppcpToken=eyJrIjoicHJvZHVjdGlvbi1leHByZXNzX2NoZWNrb3V0LSIsInUiOjEsImgiOiIyZGE1OTMzYTYxNTBiMGM4MzllZDI1ZjAzODZhYzYwNiJ9","return_url_description":"Return to your shop.","show_add_credit_card":false},"products":["EXPRESS_CHECKOUT"],"legal_consents":[{"type":"SHARE_DATA_CONSENT","granted":true}],"operations":[{"operation":"API_INTEGRATION","api_integration_preference":{"rest_api_integration":{"integration_method":"PAYPAL","integration_type":"FIRST_PARTY","first_party_details":{"features":["PAYMENT","REFUND","ADVANCED_TRANSACTIONS_SEARCH","TRACKING_SHIPMENT_READWRITE","BILLING_AGREEMENT"],"seller_nonce":"a1233wtergfsdt4365tzrshgfbaewa36AGa1233wtergfsdt4365tzrshgfbaewa36AG"}}}}]}
+Response Debug ID: 4a5feaaef9267
+Response: Array
+(
+    [code] => 201
+    [message] => Created
+)
+
+2026-02-11T01:32:39+00:00 DEBUG #8093 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:32:39+00:00 DEBUG #8093 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:32:39+00:00 DEBUG #9984 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:32:39+00:00 INFO #8093 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:32:39+00:00 DEBUG #9984 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:32:39+00:00 INFO #9984 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:45:03+00:00 DEBUG #5999 - [New Request] GET /wp-json/wc/v3/wc_paypal/webhooks
+2026-02-11T01:45:03+00:00 DEBUG #5999 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:45:04+00:00 DEBUG #5059 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:45:04+00:00 DEBUG #5059 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:45:04+00:00 INFO #5059 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:45:07+00:00 DEBUG #3625 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:45:07+00:00 DEBUG #2614 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:45:07+00:00 DEBUG #3625 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:45:07+00:00 DEBUG #2614 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:45:07+00:00 INFO #3625 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:45:07+00:00 INFO #2614 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:47:00+00:00 DEBUG #6387 - [New Request] GET /wp-json/wc/v3/wc_paypal/webhooks
+2026-02-11T01:47:00+00:00 DEBUG #6387 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:47:01+00:00 DEBUG #6627 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:47:01+00:00 DEBUG #6627 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:47:01+00:00 INFO #6627 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:47:05+00:00 DEBUG #3774 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:47:05+00:00 DEBUG #3774 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:47:05+00:00 DEBUG #3663 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:47:05+00:00 INFO #3774 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:47:05+00:00 DEBUG #3663 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:47:05+00:00 INFO #3663 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:47:19+00:00 DEBUG #7547 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:47:19+00:00 DEBUG #6954 - [New Request] POST /wp-json/wc/v3/wc_paypal/login_link
+2026-02-11T01:47:19+00:00 DEBUG #7547 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:47:19+00:00 DEBUG #6954 - Loaded onboarding URL from cache: production-express_checkout-
+2026-02-11T01:47:19+00:00 INFO #7547 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:47:19+00:00 INFO #6954 - Using cached onboarding URL for: production-express_checkout-
+2026-02-11T01:48:41+00:00 DEBUG #6371 - [New Request] POST /wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-02-11T01:48:41+00:00 DEBUG #1482 - [New Request] POST /wp-json/wc/v3/wc_paypal/authenticate/oauth
+2026-02-11T01:48:41+00:00 INFO #1482 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAAfXYmbQDaE-wXaQpJF6ztG4d1pWbHKTa-UymURhbFffX-fghm5W5GUnwf_nZ7FofO3llE56qYj0bN9Is","auth_code":"C21AAONQO5apAS8brSLCEJK5hhja1TpRZCJbkabzg1QB1rHnt5Yj5RhlzABBqdID9AIta1Jz_8jfd7DNoYGdOqPTx27Tri3AQ","use_sandbox":false}
+2026-02-11T01:48:41+00:00 INFO #6371 - Storing one-time OAuth credentials... CONTEXT: {"shared_id":"BAAfXYmbQDaE-wXaQpJF6ztG4d1pWbHKTa-UymURhbFffX-fghm5W5GUnwf_nZ7FofO3llE56qYj0bN9Is","auth_code":"C21AAONQO5apAS8brSLCEJK5hhja1TpRZCJbkabzg1QB1rHnt5Yj5RhlzABBqdID9AIta1Jz_8jfd7DNoYGdOqPTx27Tri3AQ","use_sandbox":false}
+2026-02-11T01:48:44+00:00 DEBUG #1530 - [New Request] GET /wp-admin/admin.php
+2026-02-11T01:48:44+00:00 DEBUG #1530 - Validating onboarding ppcpToken: ey...YwNiJ9
+2026-02-11T01:48:44+00:00 INFO #1530 - Validated onboarding ppcpToken: ey...YwNiJ9
+2026-02-11T01:48:44+00:00 INFO #1530 - Extracting connection data from request...
+2026-02-11T01:48:44+00:00 INFO #1530 - Found OAuth merchant data in request CONTEXT: {"merchant_id":"MH3NWZYK76XF8","merchant_email":"sudchaya@icloud.com","seller_type":"personal"}
+2026-02-11T01:48:44+00:00 INFO #1530 - Attempting OAuth login to PayPal... CONTEXT: {"sandbox":false,"shared_id":"BAAfXYmbQDaE-wXaQpJF6ztG4d1pWbHKTa-UymURhbFffX-fghm5W5GUnwf_nZ7FofO3llE56qYj0bN9Is"}
+2026-02-11T01:48:44+00:00 DEBUG #5453 - [New Request] GET /wp-admin/admin.php
+2026-02-11T01:48:44+00:00 INFO #5453 - Token is currently being processed, waiting and retrying CONTEXT: {"token":"ey...YwNiJ9"}
+2026-02-11T01:48:45+00:00 DEBUG #1530 - POST https://api-m.paypal.com/v1/oauth2/token/
+Response Debug ID: 9a065ca4015f1
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+2026-02-11T01:48:45+00:00 DEBUG #1530 - GET https://api-m.paypal.com/v1/customer/partners/K8SKZ36LQBWXJ/merchant-integrations/credentials/
+Response Debug ID: 0068b6876ddea
+Response: Array
+(
+    [code] => 200
+    [message] => OK
+)
+
+2026-02-11T01:48:45+00:00 INFO #1530 - Updating connection details CONTEXT: {"is_sandbox":false,"client_id":"BAAfXYmbQDaE-wXaQpJF6ztG4d1pWbHKTa-UymURhbFffX-fghm5W5GUnwf_nZ7FofO3llE56qYj0bN9Is","client_secret":"EAJU7x98dP9j2qaAWzizPRRrw3zGLlTJS83WRW0TcwzgmL0RLSTq-7mp_uJsrW8O8-NMfo1dz-oyuwHT","merchant_id":"MH3NWZYK76XF8","merchant_email":"sudchaya@icloud.com","merchant_country":"","seller_type":"personal"}
+2026-02-11T01:48:45+00:00 INFO #1530 - Merchant successfully connected to PayPal
+2026-02-11T01:48:45+00:00 INFO #1530 - Calling internal REST endpoint [http://thelearningcreative.local/wp-json/wc/v3/wc_paypal/common/seller-account]
+2026-02-11T01:48:46+00:00 DEBUG #9884 - [New Request] GET /wp-admin/admin.php
+2026-02-11T01:48:46+00:00 INFO #9884 - Token is currently being processed, waiting and retrying CONTEXT: {"token":"ey...YwNiJ9"}
+2026-02-11T01:48:50+00:00 DEBUG #1530 - Finished internal REST call [http://thelearningcreative.local/wp-json/wc/v3/wc_paypal/common/seller-account]
+2026-02-11T01:48:50+00:00 INFO #1530 - Internal REST success! CONTEXT: {"json":{"success":true,"data":{"country":"TH"}}}
+2026-02-11T01:48:50+00:00 INFO #1530 - Flushing API caches...
+2026-02-11T01:48:50+00:00 INFO #1530 - Merchant connected, complete onboarding and set defaults.
+2026-02-11T01:48:50+00:00 DEBUG #1530 - Webhook lock acquired for 'register'.
+2026-02-11T01:48:50+00:00 DEBUG #1530 - Webhook operation 'register' started.
+2026-02-11T01:48:51+00:00 DEBUG #1530 - GET https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:48:51+00:00 ERROR #1530 - Failed to delete webhooks: [Error] Not Found
+2026-02-11T01:48:51+00:00 INFO #1530 - Webhooks deleted.
+2026-02-11T01:48:51+00:00 DEBUG #1530 - POST https://api.woocommerce.com/integrations/ppc/v1/notifications/webhooks
+Request Body: {"url":"https:\/\/thelearningcreative.local\/wp-json\/paypal\/v1\/incoming","event_types":[{"name":"CHECKOUT.ORDER.APPROVED"},{"name":"CHECKOUT.ORDER.COMPLETED"},{"name":"CHECKOUT.PAYMENT-APPROVAL.REVERSED"},{"name":"PAYMENT.CAPTURE.REFUNDED"},{"name":"PAYMENT.AUTHORIZATION.VOIDED"},{"name":"PAYMENT.CAPTURE.REVERSED"},{"name":"PAYMENT.ORDER.CANCELLED"},{"name":"PAYMENT.CAPTURE.DENIED"},{"name":"PAYMENT.CAPTURE.COMPLETED"},{"name":"VAULT.PAYMENT-TOKEN.DELETED"},{"name":"PAYMENT.CAPTURE.PENDING"},{"name":"PAYMENT.SALE.COMPLETED"},{"name":"PAYMENT.SALE.REFUNDED"},{"name":"BILLING.SUBSCRIPTION.CANCELLED"},{"name":"BILLING.PLAN.PRICING-CHANGE.ACTIVATED"},{"name":"CATALOG.PRODUCT.UPDATED"},{"name":"BILLING.PLAN.UPDATED"},{"name":"VAULT.PAYMENT-TOKEN.CREATED"}]}
+Response: Array
+(
+    [code] => 404
+    [message] => Not Found
+)
+
+Response Body: {"statusCode":404,"error":"Not Found","message":"Not Found"}
+2026-02-11T01:48:51+00:00 ERROR #1530 - Failed to subscribe webhooks: [Error] Not Found
+2026-02-11T01:48:51+00:00 DEBUG #1530 - Webhook lock released for 'register'.
